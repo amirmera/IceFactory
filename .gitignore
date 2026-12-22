@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# Datos reales del negocio: nunca se suben
+datos_hielo.json
+build/
+dist/
+*.spec
